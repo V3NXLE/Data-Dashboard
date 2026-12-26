@@ -1,0 +1,7 @@
+problem,rows,action
+Duplicate job rows,35,Removed
+Dates in a second format,120,Converted to YYYY-MM-DD
+Machine IDs with wrong case or spaces,60,Standardised
+Missing machine IDs,25,Filled in from the tool record
+Negative quantities,8,Sign corrected
+More defects than units made,7,Excluded: the true count is unknown
